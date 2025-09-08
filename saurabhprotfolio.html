@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Saurabh Singhaniya — Portfolio</title>
+  <meta name="description"
+    content="Saurabh Singhaniya | Full-Stack Developer | Blockchain & Cybersecurity Enthusiast. Portfolio / Projects / Contact" />
+  <style>
+    /* ---------- RESET ---------- */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html,
+    body {
+      height: 100%
+    }
+
+    body {
+      font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, #ffffff 0%, #ffffff 100%);
+      color: #0f172a;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: all 0.3s ease;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.2s ease
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    /* ---------- LAYOUT ---------- */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      z-index: 10
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .logo {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0ea5a4, #06b6d4);
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 6px 25px rgba(6, 95, 70, 0.15);
+      transition: all 0.3s ease;
+    }
+
+    .logo:hover {
+      transform: rotate(8deg) scale(1.15);
+      box-shadow: 0 8px 28px rgba(6, 182, 212, 0.35);
+    }
+
+    /* Magic Navbar */
+.magic-nav {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  align-items: center;
+}
+
+.magic-nav a {
+  position: relative;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: #0f172a;
+  transition: color 0.3s ease;
+}
+
+.magic-nav a:hover {
+  color: #06b6d4;
+}
+
+.magic-line {
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, #0ea5a4, #06b6d4);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+    
+
+
+    /* ---------- HERO ---------- */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 440px;
+      gap: 32px;
+      padding: 48px 0;
+      align-items: center
+    }
+
+    .hi {
+      font-size: 16px;
+      color: #065f46;
+      font-weight: 700
+    }
+
+    .title {
+      font-size: 38px;
+      font-weight: 800;
+      margin: 12px 0;
+      color: #0f172a;
+      line-height: 1.2
+    }
+
+    .sub {
+      color: #334155;
+      margin-bottom: 20px;
+      font-size: 16px;
+      line-height: 1.5
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      flex-wrap: wrap
+    }
+
+    .btn {
+      background: linear-gradient(90deg, #0ea5a4, #0891b2);
+      color: white;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      border: 0;
+      box-shadow: 0 10px 25px rgba(2, 132, 199, 0.15);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 12px 28px rgba(6, 182, 212, 0.35);
+    }
+
+    .ghost {
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid #e2e8f0;
+      background: transparent;
+      font-weight: 700;
+      transition: all 0.3s ease;
+    }
+
+    .ghost:hover {
+      background: rgba(6, 182, 212, 0.08);
+      border-color: #06b6d4;
+      color: #06b6d4;
+      transform: translateY(-2px);
+    }
+
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 12px 35px rgba(2, 6, 23, 0.08);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(2, 6, 23, 0.12)
+    }
+
+    .avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #fef3c7, #fde68a);
+      display: grid;
+      place-items: center;
+      min-height: 260px;
+      transition: all 0.3s ease;
+    }
+
+    .avatar:hover {
+      transform: scale(1.08) rotate(-2deg);
+      box-shadow: 0 16px 36px rgba(251, 191, 36, 0.35);
+    }
+
+    .avatar h2 {
+      font-size: 22px;
+      color: #92400e
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 14px
+    }
+
+    .chip {
+      background: linear-gradient(90deg, #eff6ff, #e0f2fe);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      color: #0f172a;
+      border: 1px solid #c7e6ff;
+      transition: all 0.3s ease;
+    }
+
+    .chip:hover {
+      background: linear-gradient(135deg, #0ea5a4, #06b6d4);
+      color: white;
+      transform: scale(1.08);
+      box-shadow: 0 6px 14px rgba(6, 182, 212, 0.25);
+      cursor: pointer;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      margin-top: 40px
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px
+    }
+
+    .section-title h3 {
+      font-size: 22px;
+      color: #0f172a
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px
+    }
+
+    .project-card {
+      background: linear-gradient(180deg, #ffffff, #f9fbff);
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid rgba(2, 6, 23, 0.06);
+      transition: all 0.3s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-6px) scale(1.03);
+      border-color: rgba(6, 182, 212, 0.35);
+      box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+    }
+
+    .project-card h4 {
+      margin-bottom: 10px
+    }
+
+    .project-card p {
+      color: #475569;
+      font-size: 14px;
+      margin-bottom: 14px
+    }
+
+    .meta a {
+      color: #0891b2;
+      transition: color 0.2s ease
+    }
+
+    .meta a:hover {
+      color: #0ea5a4
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 400px;
+      gap: 20px;
+      align-items: start
+    }
+
+    .field {
+      display: block;
+      margin-bottom: 12px
+    }
+
+    input[type=text],
+    input[type=email],
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      background: white;
+      font-size: 14px;
+      transition: all 0.3s ease;
+    }
+
+    input:hover,
+    textarea:hover {
+      border-color: #06b6d4;
+      box-shadow: 0 0 10px rgba(6, 182, 212, 0.15);
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #06b6d4;
+      outline: none;
+      box-shadow: 0 0 8px rgba(6, 182, 212, 0.2)
+    }
+
+    textarea {
+      min-height: 140px;
+      resize: vertical
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      margin-top: 50px;
+      padding: 18px;
+      border-top: 1px solid #e6eef6;
+      color: #475569;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px
+    }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width:980px) {
+      .hero {
+        grid-template-columns: 1fr
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media (max-width:600px) {
+      .grid-3 {
+        grid-template-columns: 1fr
+      }
+
+      nav {
+        display: none
+      }
+
+      header {
+        gap: 12px
+      }
+
+      .title {
+        font-size: 28px
+      }
+    }
+
+    /* ---------- Animations ---------- */
+    .fade-in {
+      animation: fadeIn .7s ease both
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .small {
+      font-size: 13px;
+      color: #475569
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #f0f9ff, #eff6ff);
+      border: 1px solid #c7e6ff;
+      font-weight: 700
+    }
+
+    .badge {
+      background: #fef3c7;
+      padding: 6px 8px;
+      border-radius: 10px;
+      font-weight: 800;
+      color: #92400e
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- HEADER -->
+    <header>
+      <div class="brand">
+        <div class="logo">
+  <img src="logo.png" alt="Saurabh Logo" style="width:100%; height:100%; border-radius:14px; object-fit:cover;">
+</div>
+
+        <div>
+          <div style="font-weight:800">Saurabh Singhaniya</div>
+          <div class="small">Full-Stack Developer • Blockchain & Cybersecurity</div>
+        </div>
+      </div>
+      <nav class="magic-nav">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+  <span class="magic-line"></span>
+</nav>
+
+    </header>
+
+    <!-- HERO -->
+<section class="hero fade-in">
+  <div>
+    <div class="hi">Hello 👋 I'm</div>
+    <div class="title">Saurabh Singhaniya</div>
+    <div class="sub">
+      I build production-ready web apps. I love full-stack development, blockchain experiments, and secure systems.
+    </div>
+
+    <div class="skills">
+      <!-- React -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" 
+             alt="React" width="20" height="20" style="margin-right:6px; vertical-align:middle;">
+        React
+      </span>
+      <!-- Node.js -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" 
+             alt="Node.js" width="20" height="20" style="margin-right:6px; vertical-align:middle;">
+        Node.js
+      </span>
+      <!-- MongoDB -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" 
+             alt="MongoDB" width="20" height="20" style="margin-right:6px; vertical-align:middle;">
+        MongoDB
+      </span>
+      <!-- Express -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" 
+             alt="Express" width="20" height="20" style="margin-right:6px; vertical-align:middle; background:white; border-radius:4px; padding:2px;">
+        Express
+      </span>
+      <!-- JavaScript -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" 
+             alt="JavaScript" width="20" height="20" style="margin-right:6px; vertical-align:middle;">
+        JavaScript
+      </span>
+      <!-- Python -->
+      <span class="chip">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" 
+             alt="Python" width="20" height="20" style="margin-right:6px; vertical-align:middle;">
+        Python
+      </span>
+    </div>
+
+    <div style="margin-top:18px" class="cta-row">
+      <button class="btn" onclick="scrollToSection('projects')">View Projects</button>
+      <a class="ghost" href="#contact">Contact Me</a>
+      <a class="ghost" href="Surabh. Resume.pdf" onclick="downloadResume()">Download Resume</a>
+    </div>
+
+    <div style="margin-top:18px;color:#475569" class="small">
+      <span class="badge">Open to Work</span>
+      &nbsp;&nbsp;•&nbsp;&nbsp; Available for internships & full-time roles
+    </div>
+  </div>
+
+  <!-- AVATAR CARD WITH PHOTO -->
+  <div class="card avatar fade-in" aria-hidden="true">
+    <div style="text-align:center;padding:24px;">
+      <!-- Circular Photo -->
+      <div style="width:220px; height:220px; margin:0 auto; border-radius:50%; overflow:hidden; box-shadow:0 6px 12px rgba(243, 2, 2, 0.896);">
+        <img src="times of india pic.jpg" alt="Saurabh Photo" style="width:100%; height:100%; object-fit:cover;">
+      </div>
+
+      <h2 style="margin-top:12px">Hi — I'm Saurabh</h2>
+      <p class="small" style="max-width:260px;margin:8px auto;color:#64748b">
+        <i>Passionate about building simple, reliable and secure web apps.</i>
+      </p>
+    </div>
+  </div>
+</section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-title">
+        <h3>About Me</h3>
+      </div>
+      <div class="card fade-in" style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:260px">
+          <h4>Who am I?</h4>
+          <p class="small" style="color:#475569">
+            I'm a Computer Science student and self-driven developer. I have experience in web development,
+            cybersecurity projects and internships at CodeSoft & Code Craft. I build full-stack Web with
+            React and Node.js and focus on clean code, good UX and secure design.
+          </p>
+          <div style="margin-top:12px">
+            <strong>Location:</strong> India &nbsp; • &nbsp;<strong>Email:</strong>
+            <a href="mailto:your.email@example.com">saurabhkumar20k5@gmail.com</a>
+          </div>
+        </div>
+        <div style="width:320px;min-width:220px">
+          <h4>Quick Stats</h4>
+          <div style="display:flex;gap:10px;flex-direction:column;margin-top:8px">
+            <div style="display:flex;justify-content:space-between"><span>Internships</span><strong>3
+                (CodeSoft, Code Craft, AICTE)</strong></div>
+            <div style="display:flex;justify-content:space-between"><span>Projects</span><strong>6+ Live /
+                Demo</strong></div>
+            <div style="display:flex;justify-content:space-between"><span>Hackathons</span><strong>AceHack
+                4.0 participant</strong></div>
+            <div style="display:flex;justify-content:space-between"><span>YouTube</span><strong>Vlogs & Tech
+                content</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="section-title">
+        <h3>Skills</h3>
+      </div>
+      <div class="card fade-in">
+        <div style="display:flex;gap:18px;flex-wrap:wrap">
+          <div style="flex:1;min-width:220px">
+            <h4>Frontend</h4>
+            <div class="skills" style="margin-top:8px">
+              <span class="chip">React</span><span class="chip">HTML</span><span class="chip">CSS</span><span
+                class="chip">Tailwind</span><span class="chip">JS</span>
+            </div>
+          </div>
+          <div style="flex:1;min-width:220px">
+            <h4>Backend & DB</h4>
+            <div class="skills" style="margin-top:8px">
+              <span class="chip">Node.js</span><span class="chip">Express</span><span
+                class="chip">MongoDB</span><span class="chip">SQL</span>
+            </div>
+          </div>
+          <div style="flex:1;min-width:220px">
+            <h4>Other</h4>
+            <div class="skills" style="margin-top:8px">
+              <span class="chip">Cybersecurity</span><span class="chip">Data Science</span><span
+                class="chip">Git/GitHub</span><span class="chip">AWS/pipeline</span><span
+                class="chip">Excel</span><span class="chip">Excel</span><span class="chip">PowerPoint</span><span class="chip">Word</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-title">
+        <h3>Projects</h3>
+      </div>
+      <div class="grid-3 fade-in">
+        <div class="project-card">
+          <h4>Mess Management System</h4>
+          <p>A hostel mess booking system with tokens, daily counts & monthly payments tracking.</p>
+          <div class="meta"><a href="#">View Project →</a></div>
+        </div>
+        <div class="project-card">
+          <h4>Food Donation Website</h4>
+          <p>Zomato-like donation site with registration, login and food donation workflows.</p>
+          <div class="meta"><a href="#">View Project →</a></div>
+        </div>
+        <div class="project-card">
+          <h4>Blockchain Voting</h4>
+          <p>Secure voting system using Ethereum blockchain smart contracts.</p>
+          <div class="meta"><a href="#">View Project →</a></div>
+        </div>
+        <div class="project-card">
+          <h4>Cybersecurity Lab</h4>
+          <p>Collection of experiments and scripts for penetration testing & security
+            demonstrations.</p>
+          <div class="meta"><a href="#">View Project →</a></div>
+        </div>
+        <div class="project-card">
+          <h4>
+  YouTube Vlog Channel
+  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" 
+       viewBox="0 0 24 24" fill="#ff0000" style="margin-left:6px;vertical-align:middle;">
+    <path d="M23.498 6.186a2.993 2.993 0 0 0-2.112-2.121C19.425 3.5 12 3.5 12 3.5s-7.425 0-9.386.565A2.993 2.993 0 0 0 .502 6.186 31.544 31.544 0 0 0 0 12a31.544 31.544 0 0 0 .502 5.814 2.993 2.993 0 0 0 2.112 2.121C4.575 20.5 12 20.5 12 20.5s7.425 0 9.386-.565a2.993 2.993 0 0 0 2.112-2.121A31.544 31.544 0 0 0 24 12a31.544 31.544 0 0 0-.502-5.814zM9.75 15.5v-7l6.5 3.5-6.5 3.5z"/>
+  </svg>
+</h4>
+
+          <p>Comedy + tech vlogs for college/hostel audience with character-based skits like
+            "Neta Ji".</p>
+          <div class="meta"><a href="https://www.youtube.com/@journeywithsinghaniyavlogs">Visit Channel →</a></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-title">
+        <h3>Contact Me</h3>
+      </div>
+      <div class="contact-grid fade-in">
+        <div>
+          <form>
+            <label class="field"><input type="text" placeholder="Your Name" required /></label>
+            <label class="field"><input type="email" placeholder="Your Email" required /></label>
+            <label class="field"><textarea placeholder="Your Message"></textarea></label>
+            <button class="btn" type="submit">Send Message</button>
+          </form>
+        </div>
+        <div class="card">
+          <h4>Let's Connect</h4>
+          <p class="small" style="color:#475569">Have a project, internship or collaboration idea? I'm open
+            to opportunities. Reach out via email or social links.</p>
+          <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+            <a class="ghost" href="mailto:saurabhkumar20k5@gmail.com">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" 
+       viewBox="0 0 24 24" fill="#c71610" 
+       style="margin-right:6px; vertical-align:middle;">
+    <path d="M12 13.5l-11.5-8.5h23zM0 5.5v13h24v-13l-12 
+             8.5z"/>
+  </svg>
+  Email
+</a>
+
+            <a class="ghost" href="https://www.linkedin.com/in/saurabh-kumar-972355290/" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" 
+       viewBox="0 0 24 24" fill="#0a66c2" style="margin-right:6px;vertical-align:middle;">
+    <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 
+             2.239 5 5 5h14c2.762 0 5-2.239 
+             5-5v-14c0-2.761-2.238-5-5-5zm-11 
+             19h-3v-10h3v10zm-1.5-11.268c-.966 
+             0-1.75-.79-1.75-1.764s.784-1.764 
+             1.75-1.764 1.75.79 
+             1.75 1.764-.784 1.764-1.75 
+             1.764zm13.5 11.268h-3v-5.604c0-1.337-.027-3.061-1.865-3.061-1.867 
+             0-2.153 1.459-2.153 2.965v5.7h-3v-10h2.881v1.367h.041c.401-.761 
+             1.379-1.563 2.839-1.563 3.037 0 3.6 
+             2.001 3.6 4.601v5.595z"/>
+  </svg>
+  LinkedIn
+</a>
+
+            <a class="ghost" href="https://github.com/Mrsaurabhkumar123" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" 
+       viewBox="0 0 24 24" fill="currentColor" 
+       style="margin-right:6px;vertical-align:middle;">
+    <path d="M12 .297c-6.63 0-12 5.373-12 
+             12 0 5.303 3.438 9.8 8.205 
+             11.385.6.113.82-.258.82-.577 
+             0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.744.083-.729.083-.729 
+             1.205.084 1.84 1.237 1.84 1.237 
+             1.07 1.835 2.809 1.305 3.495.998.108-.776.418-1.305.762-1.605-2.665-.3-5.466-1.334-5.466-5.93 
+             0-1.31.468-2.38 1.236-3.22-.124-.303-.535-1.523.117-3.176 
+             0 0 1.008-.322 3.3 1.23a11.5 11.5 
+             0 0 1 3-.404c1.02.005 2.045.138 
+             3 .404 2.29-1.552 3.297-1.23 
+             3.297-1.23.653 1.653.242 2.873.118 
+             3.176.77.84 1.235 1.91 1.235 3.22 
+             0 4.61-2.803 5.625-5.475 5.92.43.372.823 
+             1.102.823 2.222 0 1.604-.015 2.896-.015 
+             3.286 0 .322.216.694.825.576 
+             4.765-1.587 8.2-6.082 8.2-11.385 
+             0-6.627-5.373-12-12-12z"/>
+  </svg>
+  GitHub
+</a>
+
+            <a class="ghost" href="https://www.youtube.com/@journeywithsinghaniyavlogs" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" 
+       viewBox="0 0 24 24" fill="#ff0000" 
+       style="margin-right:6px;vertical-align:middle;">
+    <path d="M23.498 6.186a2.974 2.974 0 0 0-2.094-2.107C19.659 
+             3.5 12 3.5 12 3.5s-7.659 0-9.404.579a2.974 
+             2.974 0 0 0-2.094 2.107A31.533 31.533 0 0 0 
+             0 12a31.533 31.533 0 0 0 .502 
+             5.814 2.974 2.974 0 0 0 2.094 
+             2.107C4.341 20.5 12 20.5 12 
+             20.5s7.659 0 9.404-.579a2.974 2.974 0 0 0 
+             2.094-2.107A31.533 31.533 0 0 0 
+             24 12a31.533 31.533 0 0 0-.502-5.814zM9.75 
+             15.568V8.432L15.818 12 9.75 15.568z"/>
+  </svg>
+  YouTube
+</a>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div>© 2025 Saurabh Singhaniya. All Rights Reserved.</div>
+      <div class="small">Designed By❤️ Saurabh Singhaniya</div>
+    </footer>
+  </div>
+<!-- Chatbot -->
+<div id="chatbot" style="position:fixed;bottom:20px;right:20px;z-index:9999;font-family:'Inter',sans-serif;">
+  <button id="chatBtn" class="btn" style="border-radius:50px;padding:12px 18px;">💬 Chat</button>
+  <div id="chatWindow" style="display:none;position:absolute;bottom:60px;right:0;width:320px;height:420px;background:white;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,0.2);overflow:hidden;flex-direction:column;display:flex;">
+    <div style="background:linear-gradient(90deg,#0ea5a4,#06b6d4);color:white;padding:14px;font-weight:700;font-size:16px;">
+      Chat with Saurabh
+    </div>
+    <div id="chatMessages" style="padding:12px;height:320px;overflow-y:auto;font-size:14px;color:#0f172a;flex:1;"></div>
+    <input id="chatInput" type="text" placeholder="Type your message..." style="width:100%;padding:10px;border:none;border-top:1px solid #e2e8f0;font-size:14px;">
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const chatBtn = document.getElementById("chatBtn");
+  const chatWindow = document.getElementById("chatWindow");
+  const chatMessages = document.getElementById("chatMessages");
+  const chatInput = document.getElementById("chatInput");
+
+  // Toggle chat window
+  chatBtn.addEventListener("click", () => {
+    chatWindow.style.display = chatWindow.style.display === "none" ? "flex" : "none";
+  });
+
+  // Chatbot replies
+  function botReply(message) {
+    message = message.toLowerCase();
+
+    // Greeting
+    if(message.includes("hello") || message.includes("hi")) {
+      return `Hello! 👋 I'm Saurabh Singhaniya, a Full-Stack Developer, Blockchain & Cybersecurity enthusiast. 
+I have experience in React, Node.js, MongoDB, Express, Python, and web security. 
+I have worked on Mess Management System, Food Donation Website, Blockchain Voting, and more. 
+You can reach me at saurabhkumar20k5@gmail.com.`;
+    }
+
+    // Projects
+    if(message.includes("projects")) return "I have built Mess Management System, Food Donation Website, Blockchain Voting, Cybersecurity Labs, and I also create tech & comedy vlogs on YouTube!";
+    
+    // Skills
+    if(message.includes("skills")) return "I work with React, Node.js, MongoDB, Express, Python, JavaScript, Tailwind CSS, and Cybersecurity tools.";
+    
+    // Contact
+    if(message.includes("contact")) return "You can email me at saurabhkumar20k5@gmail.com or connect on LinkedIn / GitHub. Links are available on my portfolio.";
+
+    // Jobs / Internship
+    if(message.includes("internship") || message.includes("job")) return "I'm open to internships & full-time roles. Feel free to contact me!";
+    
+    // Default reply
+    return "I'm still learning 🤖. Could you ask something else?";
+  }
+
+  // Send message on Enter
+  chatInput.addEventListener("keypress", (e) => {
+    if(e.key === "Enter" && chatInput.value.trim() !== "") {
+      const userMsg = chatInput.value;
+      chatMessages.innerHTML += `<div><b>You:</b> ${userMsg}</div>`;
+      chatInput.value = "";
+
+      setTimeout(() => {
+        const reply = botReply(userMsg);
+        chatMessages.innerHTML += `<div><b>Bot:</b> ${reply}</div>`;
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+      }, 500);
+    }
+  });
+});
+</script>
+
+  <script>
+   // Magic navbar underline effect
+const nav = document.querySelector(".magic-nav");
+const magicLine = document.querySelector(".magic-line");
+const links = nav.querySelectorAll("a");
+
+links.forEach(link => {
+  link.addEventListener("mouseenter", e => {
+    const { offsetLeft, offsetWidth } = e.target;
+    magicLine.style.width = `${offsetWidth}px`;
+    magicLine.style.left = `${offsetLeft}px`;
+  });
+});
+
+// Reset line when mouse leaves nav
+nav.addEventListener("mouseleave", () => {
+  magicLine.style.width = "0";
+});
+
+    
+  </script>
+</body>
+
+</html>
